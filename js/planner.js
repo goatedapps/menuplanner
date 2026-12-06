@@ -152,7 +152,7 @@ function buildWeekTable() {
 
   const table = document.createElement("table");
   table.className = "mp-week-table";
-  table.innerHTML = "<thead><tr><th></th><th>Lunch</th><th>Dinner</th></tr></thead>";
+  table.innerHTML = '<colgroup><col class="mp-week-day-column"><col><col></colgroup><thead><tr><th></th><th scope="col">Lunch</th><th scope="col">Dinner</th></tr></thead>';
 
   const slotDefsByKey = {};
   getSlotsForScope("week").forEach(s => { slotDefsByKey[s.key] = s; });
@@ -163,7 +163,9 @@ function buildWeekTable() {
 
     const th = document.createElement("th");
     th.className = "mp-week-row-label";
-    th.textContent = row.label;
+    th.scope = "row";
+    th.textContent = row.label.slice(0, 3);
+    th.setAttribute("aria-label", row.label);
     tr.appendChild(th);
 
     [row.lunchKey, row.dinnerKey].forEach(key => {
@@ -179,18 +181,6 @@ function buildWeekTable() {
 
   wrap.appendChild(table);
   return wrap;
-}
-
-// Rubber-stamp badge for the three week-scope slots whose meaning is fixed
-// by the household rules in generator.js (meatless Monday, fixed Tuesday
-// Yong Tau Foo, Wednesday's 5-part structure) — deliberately not used for
-// any other slot, so the stamp stays informative rather than decorative.
-function getDayStamp(scope, slotKey) {
-  if (scope !== "week") return null;
-  if (slotKey === "mon-dinner") return { cls: "mp-day-stamp-meatless", text: "Meatless" };
-  if (slotKey === "tue-dinner") return { cls: "mp-day-stamp-ytf", text: "Fixed · YTF" };
-  if (slotKey === "wed-dinner") return { cls: "mp-day-stamp-wed", text: "3-Part" };
-  return null;
 }
 
 // Cosmetic-only: within a meal, carbohydrate dishes display first. A stable
@@ -253,14 +243,6 @@ function buildSlotCell(slotDef, { showLabel = true } = {}) {
       moveDishToSlot(payload.slotKey, slotDef.key, payload.dishId);
     }
   });
-
-  const stamp = getDayStamp(mpCurrentPlan.scope, slotDef.key);
-  if (stamp) {
-    const stampEl = document.createElement("div");
-    stampEl.className = `mp-day-stamp ${stamp.cls}`;
-    stampEl.textContent = stamp.text;
-    card.appendChild(stampEl);
-  }
 
   if (showLabel) {
     const label = document.createElement("div");

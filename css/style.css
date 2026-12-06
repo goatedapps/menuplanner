@@ -665,34 +665,6 @@ h2 { margin-top: 0; }
   color: var(--danger);
 }
 
-/* Rubber-stamp badges — only ever applied to the three week-scope slots
-   whose meaning is fixed by the household rules (meatless Monday, fixed
-   Tuesday Yong Tau Foo, Wednesday's 5-part structure — see generator.js).
-   Deliberately not used anywhere else so the device stays informative
-   rather than decorative. Injected by planner.js's buildSlotCell(). */
-.mp-day-stamp {
-  position: absolute;
-  top: 8px;
-  right: 8px;
-  font-family: var(--font-stamp);
-  font-size: 9.5px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  padding: 4px 9px;
-  border-radius: 999px;
-  border: 1.5px solid currentColor;
-  transform: rotate(-6deg);
-  pointer-events: none;
-  opacity: 0.9;
-  white-space: nowrap;
-  background: var(--surface);
-}
-
-.mp-day-stamp-meatless { color: var(--red); }
-.mp-day-stamp-ytf { color: var(--brass); }
-.mp-day-stamp-wed { color: var(--teal); }
-
 /* Weekly plan table (Mon-Fri rows x Lunch/Dinner columns) */
 .mp-week-table-wrap {
   overflow-x: auto;

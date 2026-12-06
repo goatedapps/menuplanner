@@ -96,12 +96,25 @@ header.mp-header nav a:hover { color: var(--ink); text-decoration: none; }
 .mp-slot-actions .mp-slot-add-btn { flex: 1 1 90px; }
 .mp-slot-dish-remove, .mp-saved-plan-delete { color: var(--muted); border-color: var(--border); background: transparent; }
 .mp-slot-dish-drop-target, .mp-slot-drop-target { background: var(--soft) !important; }
-.mp-day-stamp { border-radius: 2px; font-family: var(--font-body); font-size: 11px; padding: 2px 6px; transform: none; text-transform: none; letter-spacing: 0; top: 6px; right: 6px; }
 .mp-week-table th, .mp-week-table td { border-color: var(--border); }
 .mp-week-table thead th { background: var(--paper); text-transform: none; letter-spacing: 0; font: 500 16px var(--font-body); padding: 15px; color: var(--ink); }
-.mp-week-row-label { font: 400 24px var(--font-display); text-transform: none; letter-spacing: -.4px; background: var(--paper); padding: 20px 14px !important; width: 12%; }
-.mp-week-cell { width: 44%; background: var(--surface); }
+.mp-week-row-label { font: 400 24px var(--font-display); text-transform: none; letter-spacing: -.4px; background: var(--paper); padding: 20px 10px !important; }
+.mp-week-cell { background: var(--surface); }
 .mp-week-cell .mp-slot-card { padding-top: 20px; }
+@media screen {
+  .mp-week-table { table-layout: fixed; min-width: 600px; }
+  .mp-week-day-column { width: 64px; }
+  .mp-week-table .mp-slot-actions { flex-wrap: nowrap; gap: 6px; }
+  .mp-week-table .mp-slot-actions > button {
+    min-height: 44px;
+    min-width: 0;
+    padding: 9px 8px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+  .mp-week-table .mp-slot-actions .mp-slot-add-btn { flex: 1 1 auto; }
+  .mp-week-table .mp-slot-clear-btn { flex: 0 0 auto; }
+}
 .mp-library-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 30px 24px; }
 .mp-library-category { margin-bottom: 38px; }
 .mp-library-category-heading { text-transform: none; font: 400 28px var(--font-display); letter-spacing: -.4px; border-color: var(--border); color: var(--ink); padding: 15px 0; }
@@ -195,7 +208,7 @@ input::placeholder, textarea::placeholder { color: var(--muted); opacity: 1; }
 @media print {
   :root { color-scheme: light; --ink: #000; --muted: #333; --paper: #fff; --surface: #fff; --border: #000; --teal: #000; --red: #000; --brass: #000; --steel: #000; }
   body, main, .mp-week-cell, .mp-slot-card { color: #000 !important; background: #fff !important; }
-  #mp-toast, #mp-plan-actions, header.mp-header, .mp-day-stamp { display: none !important; }
+  #mp-toast, #mp-plan-actions, header.mp-header { display: none !important; }
   .mp-week-row-label, .mp-week-table thead th, .mp-slot-dish-info .mp-slot-name, .mp-slot-label { font-family: Calibri, Arial, sans-serif; font-size: 13pt; }
   .mp-slot-dish-view { color: #000; }
   .mp-slot-note-input, .mp-slot-meal-note-input { color: #000; }
