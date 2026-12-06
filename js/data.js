@@ -3558,7 +3558,7 @@ function getLibraryCategory(item, groups = MP_SUBTYPE_GROUPS) {
   if (getDishGroup(item.subType, groups) === "soup") return "soup";
   if (item.subType === "chicken" || item.subType === "duck") return "poultry";
   if (item.subType === "beef" || item.subType === "pork") return "other-meat";
-  if (item.tags.includes("seafood")) return "seafood";
+  if (item.tags.includes("seafood") || item.subType === "seafood" || item.subType === "salmon") return "seafood";
   if (
     getDishGroup(item.subType, groups) === "vegetable" ||
     item.subType === "vegetable-potato" ||
