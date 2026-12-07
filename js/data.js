@@ -2338,23 +2338,29 @@ const MP_ITEMS = [
     "isCarbohydrate": false,
     "recipe": {
       "ingredients": [
-        "200g beef (flank, sirloin, ribeye, rump, or tenderloin), thinly sliced against the grain",
+        "200 g beef, thinly sliced against the grain",
         "1 tbsp cooking oil",
         "4 thin slices ginger",
-        "1/2 onion, roughly sliced",
-        "1/2 bell pepper (mix of green, red, yellow), sliced into bite-sized pieces",
-        "1 stalk celery, sliced thinly and diagonally",
-        "Marinade 1: 1 tbsp black peppercorns, 1 tsp white peppercorns (or substitute with black peppercorns)",
-        "Marinade 2 (seasonings): 2 tbsp oyster sauce, 1 tsp light soy sauce, 1 tbsp sesame oil, 1 tsp cornstarch, 1/2 tsp honey"
+        "½ onion, sliced",
+        "½ bell pepper, cut into bite-sized pieces",
+        "1 stalk celery, thinly sliced",
+        "Marinade: 1 tbsp ground black pepper",
+        "Marinade: 1 tsp ground white pepper (or more black pepper)",
+        "Marinade: 2 tbsp oyster sauce",
+        "Marinade: 1 tsp light soy sauce",
+        "Marinade: 1 tbsp sesame oil",
+        "Marinade: 1 tsp cornflour",
+        "Marinade: ½ tsp honey"
       ],
       "steps": [
-        "Grind or blend Marinade 1 (black and white peppercorns) to a powder with coarse bits. Combine the pepper powder, sliced beef, and Marinade 2 seasonings in a bowl. Marinate for at least 15 minutes.",
-        "Heat oil in a wok. Stir-fry the ginger, celery, and onions until the onions are soft and translucent.",
-        "Add bell peppers and stir-fry for 1 minute, or until just cooked.",
-        "Add the marinated beef and stir-fry briskly until just cooked."
+        "Mix the beef with all the marinade ingredients. Leave for at least 15 minutes. Adjust the pepper to your taste; freshly ground pepper gives the best flavour.",
+        "Heat the cooking oil in a wok. Stir-fry the ginger, onion and celery until the onion softens.",
+        "Add the bell pepper and stir-fry for about 1 minute.",
+        "Add the beef and its marinade. Stir-fry briskly until just cooked, then serve immediately."
       ]
     }
   },
+
   {
     "id": "chicken-soft-tofu-casserole",
     "name": "Chicken & Soft Tofu Casserole",
