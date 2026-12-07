@@ -76,7 +76,27 @@ const MP_ITEMS = [
     "dishType": "one-dish",
     "subType": "fish",
     "isRiceBased": false,
-    "isCarbohydrate": true
+    "isCarbohydrate": true,
+    "recipe": {
+      "ingredients": [
+        "300 g toman fish fillet, sliced and marinated with salt, cornflour and a little oil",
+        "250 g thick bee hoon, blanched",
+        "2 tomatoes, cut into wedges",
+        "2 spring onions, cut into 2-inch lengths",
+        "10 g ginger, sliced",
+        "1 tbsp corn oil",
+        "1 tsp sesame oil",
+        "¼ cup low-fat evaporated milk",
+        "1.5 litres ikan bilis or chicken stock",
+        "Pepper, to taste"
+      ],
+      "steps": [
+        "Heat the corn oil in a wok. Stir-fry the sliced ginger until fragrant.",
+        "Pour in the ikan bilis or chicken stock and bring to a boil.",
+        "Add the toman fish slices, tomato wedges, spring onions, sesame oil and evaporated milk. Cook for 2 minutes, or until the fish is cooked through.",
+        "Season with salt and pepper to taste. Ladle the soup and fish over the blanched bee hoon and serve."
+      ]
+    }
   },
   {
     "id": "kuay-teow-soup-minced-meat-seafood-fish",
