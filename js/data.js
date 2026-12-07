@@ -2344,13 +2344,7 @@ const MP_ITEMS = [
         "½ onion, sliced",
         "½ bell pepper, cut into bite-sized pieces",
         "1 stalk celery, thinly sliced",
-        "Marinade: 1 tbsp ground black pepper",
-        "Marinade: 1 tsp ground white pepper (or more black pepper)",
-        "Marinade: 2 tbsp oyster sauce",
-        "Marinade: 1 tsp light soy sauce",
-        "Marinade: 1 tbsp sesame oil",
-        "Marinade: 1 tsp cornflour",
-        "Marinade: ½ tsp honey"
+        "Marinade: 1 tbsp ground black pepper, 1 tsp ground white pepper (or more black pepper), 2 tbsp oyster sauce, 1 tsp light soy sauce, 1 tbsp sesame oil, 1 tsp cornflour, ½ tsp honey"
       ],
       "steps": [
         "Mix the beef with all the marinade ingredients. Leave for at least 15 minutes. Adjust the pepper to your taste; freshly ground pepper gives the best flavour.",
