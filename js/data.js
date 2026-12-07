@@ -841,7 +841,21 @@ const MP_ITEMS = [
     "dishType": "component",
     "subType": "chicken",
     "isRiceBased": false,
-    "isCarbohydrate": false
+    "isCarbohydrate": false,
+    "recipe": {
+      "ingredients": [
+        "6 chicken wings (about 500 grams)",
+        "2 tbsp honey",
+        "1/2 tbsp oyster sauce",
+        "1 tsp sesame oil",
+        "1/2 tsp light soy sauce"
+      ],
+      "steps": [
+        "Pat dry chicken wings.",
+        "Marinate chicken with honey, oyster sauce, sesame oil and light soy sauce for at least half an hour or overnight.",
+        "Bake in a preheated oven at 200°C (392°F) for 25 minutes or until chicken turns golden brown, basting with remaining marinade and turning once halfway."
+      ]
+    }
   },
   {
     "id": "toast-baked-chicken-marinated-lemon-pepper-cajun",
