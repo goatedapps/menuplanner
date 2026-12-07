@@ -3630,6 +3630,8 @@ function filterItems(items, { searchText = "", tagFilters = [], excludeTags = []
 // thumbnail is shown; GitHub Pages serves case-sensitively, so the filename
 // must match the id (lowercase, hyphenated) exactly, and only .png is checked.
 function getItemImagePath(item) {
+  // Refresh the replaced Noob Cook photo in browsers that cached the original.
+  if (item.id === "black-pepper-beef") return `images/${item.id}.png?v=20261207-noobcook`;
   return `images/${item.id}.png`;
 }
 
